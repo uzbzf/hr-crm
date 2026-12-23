@@ -1,0 +1,30 @@
+# Dependencies
+/node_modules
+/mcp-server/node_modules
+/.pnp
+.pnp.*
+
+# Next.js
+/.next/
+/out/
+
+# Local env & secrets (NEVER commit)
+.env
+.env.local
+.env.*.local
+/mcp-server/.env
+
+# Local SQLite database files & uploaded floor plans
+/data/*.db
+/data/*.db-shm
+/data/*.db-wal
+/data/uploads/
+*.sqlite
+*.db
+
+# Debug / OS
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts
